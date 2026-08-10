@@ -1,0 +1,258 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.dark body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+.font-display {
+  font-family: 'Plus Jakarta Sans', Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.section-pad {
+  padding-block: 7rem;
+}
+
+.eyebrow {
+  @apply text-indigo-600 uppercase tracking-[.22em] text-[0.75rem] font-black;
+}
+
+.section-title {
+  margin-top: 0.65rem;
+  font-family: 'Plus Jakarta Sans', Inter, sans-serif;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, #4f46e5, #0ea5e9);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.nav-link {
+  @apply relative rounded-[0.75rem] px-4 py-2 text-sm font-semibold text-slate-600 transition-all duration-200;
+}
+
+.dark .nav-link {
+  @apply text-slate-200;
+}
+
+.nav-link:hover {
+  @apply text-indigo-600 bg-indigo-50;
+}
+
+.dark .nav-link:hover {
+  @apply text-white bg-slate-800;
+}
+
+.icon-button {
+  @apply grid place-items-center h-10 w-10 rounded-full border border-slate-300 bg-slate-100 text-slate-700 transition-all duration-200;
+}
+
+.icon-button:hover {
+  @apply -translate-y-0.5 border-indigo-500 bg-slate-100;
+}
+
+.dark .icon-button {
+  @apply border-slate-700 bg-slate-900 text-slate-200;
+}
+
+.dark .icon-button:hover {
+  @apply bg-slate-800;
+}
+
+.btn-primary,
+.btn-secondary {
+  @apply inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-bold transition duration-200;
+}
+
+.btn-primary {
+  @apply bg-indigo-600 text-white shadow-lg shadow-indigo-500/30;
+}
+
+.btn-primary:hover {
+  @apply bg-indigo-700;
+}
+
+.btn-secondary {
+  @apply border border-slate-300 bg-slate-100 text-slate-900;
+}
+
+.dark .btn-secondary {
+  @apply border-slate-700 bg-slate-950 text-slate-100;
+}
+
+.btn-secondary:hover {
+  @apply bg-slate-200;
+}
+
+.dark .btn-secondary:hover {
+  @apply bg-slate-800;
+}
+
+.btn-secondary:hover {
+  @apply bg-slate-200;
+}
+
+.stat-card {
+  @apply border border-slate-200 rounded-[1.5rem] p-5 transition duration-200 bg-slate-50 shadow-sm;
+}
+
+.dark .stat-card {
+  @apply border-slate-800 bg-slate-950 shadow-none;
+}
+
+.stat-card:hover {
+  @apply -translate-y-1 shadow-xl;
+}
+
+.progress {
+  @apply h-2 rounded-full bg-slate-200 overflow-hidden border border-slate-200;
+}
+
+.dark .progress {
+  @apply bg-slate-800 border-slate-700;
+}
+
+.progress span {
+  @apply block h-full rounded-full bg-gradient-to-r from-indigo-600 via-sky-500 to-cyan-400;
+}
+
+.portfolio-card {
+  @apply overflow-hidden border border-slate-200 rounded-[1.5rem] bg-white text-slate-900 transition duration-300;
+}
+
+.dark .portfolio-card {
+  @apply border-slate-800 bg-slate-900 text-slate-100 shadow-none;
+}
+
+.portfolio-card:hover {
+  @apply -translate-y-1 shadow-2xl;
+}
+
+.dark .portfolio-card:hover {
+  @apply shadow-[0_20px_40px_-24px_rgba(15,23,42,0.7)];
+}
+
+.portfolio-media {
+  @apply relative overflow-hidden aspect-[4/3] rounded-[1.5rem] bg-slate-200;
+}
+
+.portfolio-overlay {
+  @apply absolute inset-0 flex items-center justify-center gap-3 bg-slate-950/70 opacity-0 transition-opacity duration-300;
+}
+
+.portfolio-card:hover .portfolio-overlay {
+  opacity: 0;
+}
+
+.filter-btn {
+  @apply rounded-full border border-slate-200 px-3 py-2 text-xs font-bold text-slate-600 transition duration-200;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  @apply bg-indigo-600 border-indigo-600 text-white;
+}
+
+.contact-item {
+  @apply flex items-center gap-4 rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 transition duration-200;
+}
+
+.dark .contact-item {
+  @apply border-slate-800 bg-slate-950/70;
+}
+
+.contact-item > span:first-child {
+  @apply grid place-items-center h-11 w-11 rounded-xl bg-indigo-100 text-indigo-700;
+}
+
+.dark .contact-item > span:first-child {
+  @apply bg-indigo-600/15 text-indigo-200;
+}
+
+.field {
+  @apply block space-y-4;
+}
+
+.field span {
+  @apply block text-sm font-semibold;
+}
+
+.field input,
+.field textarea {
+  @apply w-full rounded-[1rem] border border-slate-300 bg-white p-4 text-slate-900 outline-none transition duration-200;
+}
+
+.dark .field input,
+.dark .field textarea {
+  @apply border-slate-700 bg-slate-950 text-slate-100;
+}
+
+.field input:focus,
+.field textarea:focus {
+  @apply border-indigo-500 shadow-[0_0_0_4px_rgba(99,102,241,0.12)];
+}
+
+.error {
+  @apply mt-1 text-sm text-red-600;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+.modal-overlay {
+  @apply fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-5 backdrop-blur-sm;
+}
+
+.modal-panel {
+  @apply w-full max-w-4xl overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-6 shadow-2xl dark:border-slate-800 dark:bg-slate-950;
+}
+
+.modal-header {
+  @apply flex items-start justify-between gap-4;
+}
+
+.modal-panel p,
+.modal-panel h3,
+.modal-panel span,
+.modal-panel strong {
+  @apply text-slate-900 dark:text-slate-100;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
