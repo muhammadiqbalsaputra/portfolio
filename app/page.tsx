@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import { Inter } from 'next/font/google';
-import { useEffect, useState } from 'react';
+import { FormEvent, useEffect, useState } from 'react';
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -11,7 +11,7 @@ const portfolioItems = [
     id: 1,
     title: 'Sistem Aplikasi BANGSIS',
     category: 'Web Developer - Internship',
-    image: '/assets/images/project-1.svg',
+    image: '/assets/images/ProjectBangsis.png',
     description: 'Mengembangkan dan memelihara aplikasi web berbasis PHP untuk mendukung kebutuhan operasional TNI, dengan fokus pada peningkatan efisiensi proses dan pengelolaan data MySQL.',
     tags: ['PHP', 'MySQL', 'Web Application'],
   },
@@ -19,7 +19,7 @@ const portfolioItems = [
     id: 2,
     title: 'IT Support - PT Bumi Daya Plaza',
     category: 'IT Support',
-    image: '/assets/images/project-4.svg',
+    image: '/assets/images/ITSupport.png',
     description: 'Memberikan dukungan teknis serta membantu pengembangan dan pemeliharaan aplikasi web berbasis Laravel. Berkolaborasi dengan tim untuk menangani kebutuhan teknis dan memastikan sistem berjalan dengan baik.',
     tags: ['Laravel', 'MySQL', 'IT Support'],
   },
@@ -45,6 +45,8 @@ export default function Home() {
   const [isDark, setIsDark] = useState(false);
   const [activeProject, setActiveProject] = useState<typeof portfolioItems[number] | null>(null);
   const [year, setYear] = useState('');
+  const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
+  const [formStatus, setFormStatus] = useState('');
 
   useEffect(() => {
     const saved = localStorage.getItem('theme');
@@ -64,6 +66,18 @@ export default function Home() {
   const closeMobileMenu = () => setMobileOpen(false);
   const openProject = (item: typeof portfolioItems[number]) => setActiveProject(item);
   const closeProject = () => setActiveProject(null);
+
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+
+    const subject = encodeURIComponent(`Portfolio Contact: ${formData.subject}`);
+    const body = encodeURIComponent(
+      `Nama: ${formData.name}\nEmail: ${formData.email}\n\nPesan:\n${formData.message}`,
+    );
+
+    window.location.href = `mailto:muhammadiqbaallsaputra@gmail.com?subject=${subject}&body=${body}`;
+    setFormStatus('Membuka aplikasi email untuk mengirim pesan...');
+  };
 
   return (
     <main className={`${inter.className} bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100`}>
@@ -270,58 +284,58 @@ export default function Home() {
               Terbuka untuk kesempatan sebagai Web Developer, IT Support, dan posisi terkait teknologi. Saya siap berkontribusi, belajar, dan berkembang bersama tim.
             </p>
             <div className="mt-8 space-y-4">
-              <a href="mailto:muhammadiqbaallsaputra@gmail.com" className="contact-item flex-wrap rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-nowrap">
-                <span className="shrink-0">✉</span>
+              <a href="mailto:muhammadiqbaallsaputra@gmail.com" className="contact-item flex-col items-start gap-3 rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-row sm:items-center sm:gap-4">
+                <span className="shrink-0 text-lg">✉</span>
                 <div className="flex min-w-0 flex-col gap-1">
-                  <small>Email</small>
-                  <strong className="break-all text-sm sm:text-base">muhammadiqbaallsaputra@gmail.com</strong>
+                  <small className="text-xs uppercase tracking-[0.2em] text-slate-500">Email</small>
+                  <strong className="break-all text-[0.8rem] leading-5 sm:text-base">muhammadiqbaallsaputra@gmail.com</strong>
                 </div>
               </a>
-              <a href="tel:+62895411783280" className="contact-item flex-wrap rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-nowrap">
-                <span className="shrink-0">⌕</span>
+              <a href="tel:+62895411783280" className="contact-item flex-col items-start gap-3 rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-row sm:items-center sm:gap-4">
+                <span className="shrink-0 text-lg">⌕</span>
                 <div className="flex min-w-0 flex-col gap-1">
-                  <small>Telepon</small>
-                  <strong className="break-all text-sm sm:text-base">+62 895411783280</strong>
+                  <small className="text-xs uppercase tracking-[0.2em] text-slate-500">Telepon</small>
+                  <strong className="text-[0.8rem] leading-5 sm:text-base">+62 895411783280</strong>
                 </div>
               </a>
-              <div className="contact-item flex-wrap rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-nowrap">
-                <span className="shrink-0">⌖</span>
+              <div className="contact-item flex-col items-start gap-3 rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-row sm:items-center sm:gap-4">
+                <span className="shrink-0 text-lg">⌖</span>
                 <div className="flex min-w-0 flex-col gap-1">
-                  <small>Lokasi</small>
-                  <strong className="text-sm sm:text-base">Jakarta, Indonesia</strong>
+                  <small className="text-xs uppercase tracking-[0.2em] text-slate-500">Lokasi</small>
+                  <strong className="text-[0.8rem] leading-5 sm:text-base">Jakarta, Indonesia</strong>
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="rounded-[2rem] border border-slate-200 bg-slate-50 p-5 sm:p-8 dark:border-slate-800 dark:bg-slate-950/60" data-reveal>
+          <form onSubmit={handleSubmit} className="rounded-[2rem] border border-slate-200 bg-slate-50 p-5 sm:p-8 dark:border-slate-800 dark:bg-slate-950/60" data-reveal>
             <div className="space-y-5">
               <div className="grid gap-6 sm:grid-cols-2">
                 <label className="field">
                   <span>Nama</span>
-                  <input name="name" type="text" placeholder="Nama Anda" required minLength={2} />
+                  <input name="name" type="text" placeholder="Nama Anda" required minLength={2} value={formData.name} onChange={(event) => setFormData({ ...formData, name: event.target.value })} />
                   <small className="error"></small>
                 </label>
                 <label className="field">
                   <span>Email</span>
-                  <input name="email" type="email" placeholder="email@domain.com" required />
+                  <input name="email" type="email" placeholder="email@domain.com" required value={formData.email} onChange={(event) => setFormData({ ...formData, email: event.target.value })} />
                   <small className="error"></small>
                 </label>
               </div>
               <label className="field mt-4 sm:mt-8">
                 <span>Subjek</span>
-                <input name="subject" type="text" placeholder="Ringkas tujuan kontak Anda" required minLength={3} />
+                <input name="subject" type="text" placeholder="Ringkas tujuan kontak Anda" required minLength={3} value={formData.subject} onChange={(event) => setFormData({ ...formData, subject: event.target.value })} />
                 <small className="error"></small>
               </label>
               <label className="field mt-4 sm:mt-8">
                 <span>Pesan</span>
-                <textarea name="message" rows={6} placeholder="Tuliskan tujuan kontak Anda secara singkat." required minLength={10} />
+                <textarea name="message" rows={6} placeholder="Tuliskan tujuan kontak Anda secara singkat." required minLength={10} value={formData.message} onChange={(event) => setFormData({ ...formData, message: event.target.value })} />
                 <small className="error"></small>
               </label>
             </div>
             <button className="btn-primary mt-6 w-full justify-center" type="submit">Kirim Pesan <span>↗</span></button>
-            <p id="form-status" className="mt-4 hidden rounded-xl p-3 text-sm"></p>
-          </div>
+            {formStatus ? <p id="form-status" className="mt-4 rounded-xl bg-emerald-50 p-3 text-sm text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">{formStatus}</p> : null}
+          </form>
         </div>
       </section>
 
