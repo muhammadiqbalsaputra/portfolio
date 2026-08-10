@@ -19,7 +19,7 @@ const portfolioItems = [
     id: 2,
     title: 'IT Support - PT Bumi Daya Plaza',
     category: 'IT Support',
-    image: '/assets/images/ITSupport.png',
+    image: '/assets/images/IT-Support-Services.jpg',
     description: 'Memberikan dukungan teknis serta membantu pengembangan dan pemeliharaan aplikasi web berbasis Laravel. Berkolaborasi dengan tim untuk menangani kebutuhan teknis dan memastikan sistem berjalan dengan baik.',
     tags: ['Laravel', 'MySQL', 'IT Support'],
   },
@@ -283,26 +283,26 @@ export default function Home() {
             <p className="mt-5 text-sm leading-7 text-slate-600 dark:text-slate-300 sm:text-base sm:leading-8">
               Terbuka untuk kesempatan sebagai Web Developer, IT Support, dan posisi terkait teknologi. Saya siap berkontribusi, belajar, dan berkembang bersama tim.
             </p>
-            <div className="mt-8 space-y-4">
-              <a href="mailto:muhammadiqbaallsaputra@gmail.com" className="contact-item flex-col items-start gap-3 rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-row sm:items-center sm:gap-4">
-                <span className="shrink-0 text-lg">✉</span>
+            <div className="mt-8 space-y-3">
+              <a href="mailto:muhammadiqbaallsaputra@gmail.com" className="contact-item flex-col items-center gap-2 rounded-[1.25rem] border border-slate-200 bg-slate-50 p-3 text-center dark:border-slate-800 dark:bg-slate-950/70 sm:flex-row sm:items-center sm:gap-4 sm:p-4 sm:text-left">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-lg text-indigo-600 dark:bg-indigo-500/10 dark:text-indigo-300">✉</span>
                 <div className="flex min-w-0 flex-col gap-1">
-                  <small className="text-xs uppercase tracking-[0.2em] text-slate-500">Email</small>
-                  <strong className="break-all text-[0.8rem] leading-5 sm:text-base">muhammadiqbaallsaputra@gmail.com</strong>
+                  <small className="text-[0.65rem] uppercase tracking-[0.2em] text-slate-500">Email</small>
+                  <strong className="break-words text-[0.74rem] leading-5 sm:text-sm">muhammadiqbaallsaputra@gmail.com</strong>
                 </div>
               </a>
-              <a href="tel:+62895411783280" className="contact-item flex-col items-start gap-3 rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-row sm:items-center sm:gap-4">
-                <span className="shrink-0 text-lg">⌕</span>
+              <a href="tel:+62895411783280" className="contact-item flex-col items-center gap-2 rounded-[1.25rem] border border-slate-200 bg-slate-50 p-3 text-center dark:border-slate-800 dark:bg-slate-950/70 sm:flex-row sm:items-center sm:gap-4 sm:p-4 sm:text-left">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-lg text-indigo-600 dark:bg-indigo-500/10 dark:text-indigo-300">⌕</span>
                 <div className="flex min-w-0 flex-col gap-1">
-                  <small className="text-xs uppercase tracking-[0.2em] text-slate-500">Telepon</small>
-                  <strong className="text-[0.8rem] leading-5 sm:text-base">+62 895411783280</strong>
+                  <small className="text-[0.65rem] uppercase tracking-[0.2em] text-slate-500">Telepon</small>
+                  <strong className="text-[0.74rem] leading-5 sm:text-sm">+62 895411783280</strong>
                 </div>
               </a>
-              <div className="contact-item flex-col items-start gap-3 rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-row sm:items-center sm:gap-4">
-                <span className="shrink-0 text-lg">⌖</span>
+              <div className="contact-item flex-col items-center gap-2 rounded-[1.25rem] border border-slate-200 bg-slate-50 p-3 text-center dark:border-slate-800 dark:bg-slate-950/70 sm:flex-row sm:items-center sm:gap-4 sm:p-4 sm:text-left">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-lg text-indigo-600 dark:bg-indigo-500/10 dark:text-indigo-300">⌖</span>
                 <div className="flex min-w-0 flex-col gap-1">
-                  <small className="text-xs uppercase tracking-[0.2em] text-slate-500">Lokasi</small>
-                  <strong className="text-[0.8rem] leading-5 sm:text-base">Jakarta, Indonesia</strong>
+                  <small className="text-[0.65rem] uppercase tracking-[0.2em] text-slate-500">Lokasi</small>
+                  <strong className="text-[0.74rem] leading-5 sm:text-sm">Jakarta, Indonesia</strong>
                 </div>
               </div>
             </div>
