@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Portofolio — Muhammad Iqbal Saputra',
+  title: 'Portofolio - Muhammad Iqbal Saputra',
   description: 'Portofolio profesional untuk lamaran kerja IT Support dan Web Developer.',
 };
 

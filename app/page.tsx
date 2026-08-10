@@ -265,36 +265,36 @@ export default function Home() {
         <div className="mx-auto grid max-w-7xl gap-14 px-5 lg:grid-cols-[.8fr_1.2fr] lg:px-8">
           <div data-reveal>
             <p className="eyebrow">Hubungi Saya</p>
-            <h2 className="section-title">Siap Berkontribusi Bersama Tim Anda.</h2>
-            <p className="mt-5 leading-8 text-slate-600 dark:text-slate-300">
+            <h2 className="section-title text-[clamp(1.8rem,4vw,2.6rem)]">Siap Berkontribusi Bersama Tim Anda.</h2>
+            <p className="mt-5 text-sm leading-7 text-slate-600 dark:text-slate-300 sm:text-base sm:leading-8">
               Terbuka untuk kesempatan sebagai Web Developer, IT Support, dan posisi terkait teknologi. Saya siap berkontribusi, belajar, dan berkembang bersama tim.
             </p>
             <div className="mt-8 space-y-4">
-              <a href="mailto:muhammadiqbaallsaputra@gmail.com" className="contact-item rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
-                <span>✉</span>
-                <div className="flex flex-col gap-1">
+              <a href="mailto:muhammadiqbaallsaputra@gmail.com" className="contact-item flex-wrap rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-nowrap">
+                <span className="shrink-0">✉</span>
+                <div className="flex min-w-0 flex-col gap-1">
                   <small>Email</small>
-                  <strong>muhammadiqbaallsaputra@gmail.com</strong>
+                  <strong className="break-all text-sm sm:text-base">muhammadiqbaallsaputra@gmail.com</strong>
                 </div>
               </a>
-              <a href="tel:+62895411783280" className="contact-item rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
-                <span>⌕</span>
-                <div className="flex flex-col gap-1">
+              <a href="tel:+62895411783280" className="contact-item flex-wrap rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-nowrap">
+                <span className="shrink-0">⌕</span>
+                <div className="flex min-w-0 flex-col gap-1">
                   <small>Telepon</small>
-                  <strong>+62 895411783280</strong>
+                  <strong className="break-all text-sm sm:text-base">+62 895411783280</strong>
                 </div>
               </a>
-              <div className="contact-item rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
-                <span>⌖</span>
-                <div className="flex flex-col gap-1">
+              <div className="contact-item flex-wrap rounded-[1.5rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70 sm:flex-nowrap">
+                <span className="shrink-0">⌖</span>
+                <div className="flex min-w-0 flex-col gap-1">
                   <small>Lokasi</small>
-                  <strong>Jakarta, Indonesia</strong>
+                  <strong className="text-sm sm:text-base">Jakarta, Indonesia</strong>
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="rounded-[2rem] border border-slate-200 bg-slate-50 p-6 dark:border-slate-800 dark:bg-slate-950/60 sm:p-8" data-reveal>
+          <div className="rounded-[2rem] border border-slate-200 bg-slate-50 p-5 sm:p-8 dark:border-slate-800 dark:bg-slate-950/60" data-reveal>
             <div className="space-y-5">
               <div className="grid gap-6 sm:grid-cols-2">
                 <label className="field">
@@ -308,12 +308,12 @@ export default function Home() {
                   <small className="error"></small>
                 </label>
               </div>
-              <label className="field mt-8">
+              <label className="field mt-4 sm:mt-8">
                 <span>Subjek</span>
                 <input name="subject" type="text" placeholder="Ringkas tujuan kontak Anda" required minLength={3} />
                 <small className="error"></small>
               </label>
-              <label className="field mt-8">
+              <label className="field mt-4 sm:mt-8">
                 <span>Pesan</span>
                 <textarea name="message" rows={6} placeholder="Tuliskan tujuan kontak Anda secara singkat." required minLength={10} />
                 <small className="error"></small>
