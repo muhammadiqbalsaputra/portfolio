@@ -1,37 +1,64 @@
-# Portfolio Tailwind — Starter Kit
+# Portfolio Muhammad Iqbal Saputra
 
-Template portfolio responsive berbahasa Indonesia dengan Tailwind CSS utility classes, vanilla JavaScript, dark/light mode, filter portfolio, modal detail project, testimonial carousel, validasi form, loading screen, parallax ringan, reveal animation, dan SEO metadata dasar.
+Portfolio pribadi ini dibangun menggunakan Next.js dan Tailwind CSS untuk menampilkan profil, pengalaman, project unggulan, serta kontak profesional saya dalam bentuk website modern dan responsif.
 
-## Struktur
+## Fitur utama
 
-- `index.html` — halaman utama
-- `assets/css/style.css` — komponen kecil/custom CSS yang melengkapi utility Tailwind
-- `assets/js/main.js` — seluruh interaksi
-- `assets/images/*.svg` — placeholder visual yang bisa diganti
-- `assets/favicon.svg` — favicon
-- `assets/cv-placeholder.txt` — ganti dengan CV PDF Anda
-- `README.md` — panduan
+- Halaman portfolio responsif untuk desktop dan mobile
+- Tema terang/gelap dengan toggle yang tersimpan di browser
+- Section profil, tentang saya, keahlian, portfolio, dan kontak
+- Modal detail project untuk melihat deskripsi singkat setiap karya
+- Form kontak yang membuka aplikasi email secara langsung
+- Integrasi gambar dan file CV yang dapat diunduh
 
-## Menjalankan
+## Teknologi yang dipakai
 
-Cara paling sederhana: buka `index.html` di browser.
+- Next.js 14
+- React 18
+- Tailwind CSS
+- TypeScript
 
-Untuk development yang lebih nyaman, gunakan local server, misalnya:
-- VS Code Live Server
-- `python -m http.server 8000`
+## Struktur proyek
 
-## Kustomisasi cepat
+- app/ — halaman utama dan layout aplikasi
+- public/assets/ — gambar, file CV, dan aset visual portfolio
+- tailwind.config.js — konfigurasi Tailwind
+- package.json — daftar script dan dependency proyek
 
-1. Ganti nama, title, bio, kontak, social links, dan statistik di `index.html`.
-2. Ganti data project, services, dan testimonials di bagian array pada `assets/js/main.js`.
-3. Ganti placeholder SVG di `assets/images/` dengan foto/project Anda sendiri.
-4. Ganti `assets/cv-placeholder.txt` dengan file CV PDF dan ubah link download di HTML jika perlu.
-5. Form saat ini hanya melakukan validasi frontend. Hubungkan ke backend, Formspree, Netlify Forms, atau API Anda agar submission benar-benar terkirim.
-6. Tailwind dimuat via CDN untuk kemudahan. Untuk production, sebaiknya compile Tailwind menggunakan build pipeline agar CSS lebih kecil dan terkontrol.
+## Cara menjalankan
 
-## Catatan SEO & performa
+1. Install dependency:
+   ```bash
+   npm install
+   ```
 
-- Sudah tersedia `description`, semantic sections, heading hierarchy, alt text, lazy-loading project images, dan `theme-color`.
-- Untuk production, gunakan gambar WebP/AVIF yang terkompresi.
-- Tambahkan Open Graph/Twitter metadata dan sitemap ketika domain sudah final.
-- Jika menggunakan font eksternal, pertimbangkan self-hosting untuk kontrol performa.
+2. Jalankan development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Buka browser di:
+   ```bash
+   http://localhost:3000
+   ```
+
+## Script yang tersedia
+
+- npm run dev — menjalankan aplikasi di mode development
+- npm run build — membuat build produksi
+- npm run start — menjalankan build produksi
+
+## Kustomisasi
+
+Anda dapat mengubah konten portfolio dengan menyesuaikan data di halaman utama, seperti:
+- nama, bio, dan deskripsi profil
+- daftar project dan pengalaman
+- keahlian serta statistik
+- foto profil dan file CV
+- informasi kontak
+
+## Kontak
+
+Email: muhammadiqbaallsaputra@gmail.com
+
+Portfolio ini dibuat untuk menampilkan kemampuan saya dalam bidang web development, IT support, dan pemecahan masalah teknis secara profesional.
